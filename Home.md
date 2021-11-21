@@ -8,3 +8,5 @@ Youtube Links :
 [Python Pandas](https://www.youtube.com/watch?v=nOtUMp7NEbE)
 
 [Java8 Interface](https://www.youtube.com/watch?v=JahmGV-dPCU)
+
+[Numpy in Python](https://www.youtube.com/watch?v=pcXvm_-kCOM)
