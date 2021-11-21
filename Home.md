@@ -10,3 +10,7 @@ Youtube Links :
 [Java8 Interface](https://www.youtube.com/watch?v=JahmGV-dPCU)
 
 [Numpy in Python](https://www.youtube.com/watch?v=pcXvm_-kCOM)
+
+
+# SQL Tutorials :
+[How to Rename Column in SQL](https://www.youtube.com/watch?v=qHloOLbhVgE)
