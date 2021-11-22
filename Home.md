@@ -11,6 +11,8 @@ Youtube Links :
 
 [Numpy in Python](https://www.youtube.com/watch?v=pcXvm_-kCOM)
 
+[UnBound Local Variable - Python](https://www.youtube.com/watch?v=mjqZ9loNoWc&list=PLfn1X0acn8m2kLEIb6N8m9RPp_WEXbBm6&index=2)
+
 
 # SQL Tutorials :
 [How to Rename Column in SQL](https://www.youtube.com/watch?v=qHloOLbhVgE)
